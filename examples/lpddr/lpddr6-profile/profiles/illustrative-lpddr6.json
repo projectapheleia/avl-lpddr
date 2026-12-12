@@ -1,0 +1,41 @@
+{
+  "name": "illustrative-lpddr6-16Gb",
+  "illustrative": true,
+  "notes": "Illustrative values only, not a real part. JESD209-6 gives no latencies above 10667 Mbps; these extend the 10667 Mbps band's values in proportion to the data rate so the UVC can run there. Replace them with a device datasheet's.",
+  "generation": "lpddr6",
+  "density": "16Gb",
+  "bands": {
+    "11733": {
+      "rl": {"lp0_dvfsl0_set0": 62, "lp0_dvfsl0_set1": 68, "lp0_dvfsl0_set2": 75,
+             "lp1_dvfsl0_set0": 70, "lp1_dvfsl0_set1": 77},
+      "wl": {"setA": 29, "setB": 59},
+      "nwr": 35, "nrbtp": 15,
+      "symbols": {"nWTP": 35, "nACU": 65, "nRTP_BL24": 15, "nRTP_BL48": 27,
+                  "tWCK2DQO_max": {"ns": 1.6}, "tWCK2DQI_max": {"ns": 0.6}},
+      "wck_sync": {"tWCKPRE_static": 11, "tWCKPRE_toggle_RD_half": 2, "tWCKPRE_toggle_WR_half": 2,
+                   "tWCKPRE_total_RD": 26, "tWCKPRE_total_WR": 18, "tWCKENL_FS": 13}
+    },
+    "12800": {
+      "rl": {"lp0_dvfsl0_set0": 68, "lp0_dvfsl0_set1": 74, "lp0_dvfsl0_set2": 82,
+             "lp1_dvfsl0_set0": 77, "lp1_dvfsl0_set1": 84},
+      "wl": {"setA": 31, "setB": 65},
+      "nwr": 39, "nrbtp": 16,
+      "symbols": {"nWTP": 39, "nACU": 71, "nRTP_BL24": 16, "nRTP_BL48": 28,
+                  "tWCK2DQO_max": {"ns": 1.6}, "tWCK2DQI_max": {"ns": 0.6}},
+      "wck_sync": {"tWCKPRE_static": 12, "tWCKPRE_toggle_RD_half": 2, "tWCKPRE_toggle_WR_half": 2,
+                   "tWCKPRE_total_RD": 28, "tWCKPRE_total_WR": 19, "tWCKENL_FS": 14}
+    },
+    "14400": {
+      "rl": {"lp0_dvfsl0_set0": 76, "lp0_dvfsl0_set1": 84, "lp0_dvfsl0_set2": 92,
+             "lp1_dvfsl0_set0": 86, "lp1_dvfsl0_set1": 94},
+      "wl": {"setA": 35, "setB": 73},
+      "nwr": 43, "nrbtp": 17,
+      "symbols": {"nWTP": 43, "nACU": 80, "nRTP_BL24": 17, "nRTP_BL48": 30, "BLn_L_BL24": 13, "BLn_L_BL48": 26,
+                  "tWCK2DQO_max": {"ns": 1.6}, "tWCK2DQI_max": {"ns": 0.6}},
+      "wck_sync": {"tWCKPRE_static": 13, "tWCKPRE_toggle_RD_half": 2, "tWCKPRE_toggle_WR_half": 2,
+                   "tWCKPRE_total_RD": 31, "tWCKPRE_total_WR": 21, "tWCKENL_FS": 16}
+    }
+  },
+  "mr_defaults": {"85": 64},
+  "prac_threshold": 512
+}

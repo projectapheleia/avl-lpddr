@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+venv/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Extracted JEDEC text: licensed material, never commit
+.spec/
+
+# Simulation
+sim_build*/
+results*.xml
+*.vcd
+*.fst
+*.fsdb
+.failed*
+.passed*
+*.log
+doc/build/
+coverage*.json
+check_evidence.*.json
+*.trace.csv
+*.perf.csv
+*.perf.json
+memory_dump.*

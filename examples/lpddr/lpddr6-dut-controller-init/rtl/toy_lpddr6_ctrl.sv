@@ -1,0 +1,1 @@
+../../lpddr6-dut-controller/rtl/toy_lpddr6_ctrl.sv

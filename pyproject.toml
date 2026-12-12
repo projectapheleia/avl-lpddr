@@ -1,0 +1,53 @@
+[project]
+name = "avl-lpddr"
+version = "0.1.0"
+description = "Apheleia Verification Library - LPDDR (LPDDR6 and LPDDR5X) verification component."
+authors = [{name = "avl", email = "avl@projectapheleia.net"}]
+maintainers = [{name = "avl", email = "avl@projectapheleia.net"}]
+keywords = ["hdl", "verification", "AVL", "UVM", "LPDDR", "LPDDR6", "LPDDR5X", "JEDEC"]
+license = {file = "LICENSE"}
+readme = "README.md"
+requires-python = ">=3.10"
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python"
+]
+dependencies = [
+    "avl-core>=1.2.0",
+    "cocotb>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "sphinx>=8.1.3",
+    "sphinx_rtd_theme>=3.0.2",
+    "sphinxcontrib-wavedrom>=3.0.4",
+    "wavedrom>=2.0.3",
+    "ruff>=0.11.0"
+]
+
+[build-system]
+requires = ["poetry-core>=2.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+packages = [{ include = "avl_lpddr" }]
+include = [{ path = "avl_lpddr/rtl/*.sv", format = ["sdist", "wheel"] }]
+
+[tool.ruff]
+target-version = "py310"
+src = ["avl_lpddr", "examples"]
+exclude = ["doc", "build", "dist", "venv", ".venv", ".spec"]
+line-length = 200
+fix = false
+
+[tool.ruff.lint]
+select = ["E", "F", "B", "I", "UP", "C90"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 30
+
+[project.scripts]
+avl-lpddr-get-verilog = "avl_lpddr._tools:get_verilog"
+avl-lpddr-trace = "avl_lpddr._tools:trace"
